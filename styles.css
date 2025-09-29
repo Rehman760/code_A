@@ -1,0 +1,198 @@
+/* div{
+    background-color: lightcoral;
+} */
+
+/*
+specificity: 1
+1.inline
+2.id
+3.class, attribute, pseudo-class
+4.element, pseudo-element
+5.universal, combinators, negation
+
+*/
+/* div{
+    border: 5px solid;
+} */
+/* all nested paragraph inside a div will be yellow 
+div p{
+    color: yellow;
+} */
+ /* direct child paragraph of div
+div>p{
+    color: yellow;
+} */
+
+/* only first sibling paragraph of div
+div + p{
+    color: blue; 
+}
+    */
+    /* general sibling
+    main ~ p{
+        color: blue;
+    } */
+     /* p,h1,h2{
+    color: green;
+     }
+     h2{
+        background-color: yellow;
+     } */
+
+/* p{
+    color: yellow;
+}
+#unique{
+    color: blue;
+}
+#unique2{
+    color: purple; 
+}
+*/
+
+/* div p{
+    color: blue;
+} */
+ /* div~p{
+    color: blue;
+ } */
+/* border example css */
+ /* h1{
+    border-top-style: dotted;
+    border-top-color: silver;
+    border-bottom-style: dotted;
+    border-left-style: double;
+    border-right-style: double;
+    border-left-width: 10px;
+    border-left-color: silver;
+ }
+ p{
+    border-style: solid;
+    border-width: 5px;
+    border-color: gold;
+    border-radius: 10px;
+    padding: 5px;
+
+ } */
+
+ /* background image example css */
+ /* body{
+    background-image: url("https://images.unsplash.com/photo-1506744038136-46273834b3fb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80");
+    background-repeat: no-repeat;
+    background-size:cover;
+    background-attachment: fixed;
+   background-position: center;
+ }
+
+ h1{
+    background: linear-gradient(to right,black,green,red);
+        background-repeat: no-repeat;
+        background-attachment: fixed;}
+
+    p{
+        background: linear-gradient(to left, skyblue,white);
+        background-repeat: no-repeat;
+        background-attachment: fixed;
+
+    } */
+
+    /* float example css */
+
+    /* .box{
+       width: 50px;
+       height: 50px;
+       border: 1px solid;
+       background-color: lightblue;
+       float: right;
+
+    
+    }
+    p{
+        clear:both;    
+    } */
+
+
+/* position(absolute and relative) example css */
+
+/* .box{
+    width: 150px;
+    height: 150px;
+    background-color: coral;
+    position: relative;
+    top: 50px;
+    
+} 
+ .box1{
+    width: 150px;
+    height: 150px;
+    background-color: coral;
+    position: relative;
+    top: 50px;
+    left: 50px;
+    
+}
+.box2{
+    width:50px;
+    height:50px;
+    background-color: lightblue;
+    position: sticky; 
+    top:auto;
+    
+   
+} */
+
+/* li nth style example css */
+/* .list1 li:nth-child(2n){
+    background-color: lightblue;
+}
+
+.list2 li:nth-child(2n+1){
+    background-color: lightgreen;
+} */
+ /* font awesome example css */
+/* .fa-car{
+    color: red;
+    font-size: 50px;
+    padding: 10px;
+} */
+
+/* transform css example */
+
+
+
+/*Animation example css */
+/* .animation{
+    width: 250px;
+    height: 250px;
+    font-size: 225px;
+    background-color: skyblue;
+    border: 5px solid;
+    animation-name: mySlide, myRotate, myOpacity, myScale;   
+    animation-duration: 10s;
+    animation-iteration-count: 1;
+    animation-delay: 0s;
+    animation-timing-function: ease-in-out;
+
+}
+
+@keyframes mySlide {
+    from {margin-right: 0px;}
+    to { margin-left: 400px;}
+}
+
+
+@keyframes myRotate{
+    100% {transform: rotateX(360deg); }
+}
+
+@keyframes myOpacity{
+    0% {opacity: 0;}
+    50% {opacity: 0.5;}
+    100% {opacity: 1;}
+}
+
+@keyframes myScale{
+    0% {transform: scale(1);}
+    50% {transform: scale(1.5);}
+    100% {transform: scale(1);}
+} */
